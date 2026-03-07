@@ -1,0 +1,12 @@
+services:
+  postgres_db:
+    image: postgres:15-alpine
+    container_name: ledger_postgres
+    environment:
+      POSTGRES_USER: dev_user
+      POSTGRES_PASSWORD: dev_password
+      POSTGRES_DB: ledger_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
