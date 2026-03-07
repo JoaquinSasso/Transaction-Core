@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"fmt"
 	"log"
-
+	_ "github.com/lib/pq" // The underscore (_) is MANDATORY here
 	"github.com/google/uuid"
 	"github.com/joasasso/financial-ledger/internal/transfer/adapter"
 	"github.com/joasasso/financial-ledger/internal/transfer/domain"
